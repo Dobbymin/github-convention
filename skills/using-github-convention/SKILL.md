@@ -30,6 +30,7 @@ Load only the skill needed for the current phase:
 
 ## Output & Report Language
 
+- Write every response to the user (chat replies, progress updates, questions, summaries) in Korean, regardless of the language of the request. Code, commands, file paths, and error messages stay verbatim.
 - Write Issue titles/bodies, PR titles/bodies, commit subjects/bodies, and worker/reviewer reports in Korean when the user writes in Korean or requests Korean. When the user writes in English or requests English, write them in English. Otherwise match the user's language, unless a user or project instruction explicitly specifies another language.
 - Keep technical identifiers, code, API names, file paths, Git commands, required closing keywords (`Closes #123`), status tokens (`READY_FOR_PR`, `BLOCKED`, `PASS`, `FAIL`), and Conventional Commit prefixes unchanged. Write human-readable text after the prefix in the selected language (for example, `feat: 로그인 세션 갱신 처리`).
 - Verify language compliance before every commit or GitHub write; fix non-compliant drafts first.
